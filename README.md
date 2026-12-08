@@ -16,9 +16,9 @@ Construction d'un pipeline de données moderne de bout en bout (ELT) sur les don
 
 ### Semaine 1 : SQL Analytique, BigQuery & Git
 - [x] Création du dépôt GitHub et initialisation de la documentation (`README.md`)
-- [ ] Maîtrise des CTE et Window Functions (`ROW_NUMBER()`, `OVER()`)
-- [ ] Pratique des jointures (`LEFT JOIN`), `CASE WHEN` et `COALESCE`
-- [ ] Configuration de Google BigQuery Sandbox et création du dataset `raw_olist`
+- [x] Maîtrise des CTE et Window Functions (`ROW_NUMBER()`, `OVER()`)
+- [x] Pratique des jointures (`LEFT JOIN`), `CASE WHEN` et `COALESCE`
+- [x] Configuration de Google BigQuery Sandbox et création du dataset `raw_olist`
 
 ### Semaine 2 : dbt Cloud & Qualité des données
 - [ ] Connexion de dbt Cloud à BigQuery et GitHub
