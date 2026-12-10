@@ -1,0 +1,18 @@
+version: 2
+
+sources:
+  - name: olist
+    description: "Données brutes e-commerce Olist importées depuis Kaggle dans BigQuery"
+    database: olist-analytics-project-517111
+    schema: raw_olist
+    tables:
+      - name: Orders
+        description: "Table centrale des commandes clients"
+      - name: customers
+        description: "Référentiel des clients et localisation"
+      - name: Order_items
+        description: "Détail des articles achetés par commande"
+      - name: products
+        description: "Catalogue des produits"
+      - name: order_payments
+        description: "Moyens et montants des paiements par commande"
